@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторная работа № 10 — jQuery</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    
+    #todo-list li { padding: 4px 8px; }
+    .error { border: 2px solid rgb(213, 34, 34); }
+    #greeting { margin-top: 10px;margin-bottom: 10px; font-size: 20px; font-weight: bold; color: green; }
+  </style>
+</head>
+<body>
+
+  
+  <section>
+    <h2>Задание №1. Список дел</h2>
+
+    <ul id="todo-list">
+      <li>Купить продукты</li>
+      <li>Сделать веб-дизайн</li>
+      <li>Дописать курсовую работу</li>
+      <li>Почитать книгу</li>
+    </ul>
+
+    <button id="action-btn">Выполнить</button>
+  </section>
+
+  
+  <section>
+    <h2>Задание 2. Форма</h2>
+
+    <form id="my-form">
+      <label>Имя:
+        <input type="text" id="name">
+      </label><br><br>
+
+      <label>Пароль:
+        <input type="password" id="password">
+      </label><br><br>
+
+      <button type="submit">Отправить</button>
+    </form>
+
+    <div id="greeting"></div>
+  </section>
+
+<img src="photo.jpg"  width="300">
+
+  <script src="script.js"></script>
+</body>
+</html>
